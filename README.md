@@ -1,4 +1,7 @@
 # Walmart-Sales-forecasting-Kaggle-Case-Study
+
+![Image](https://github.com/user-attachments/assets/b123ce55-418e-4fea-9152-fd58324b8e8f)
+
 Introduction:
 Welcome to this Kaggle case study on sales forecasting for retail stores. In today's highly competitive retail landscape, accurate sales forecasting is crucial for businesses to optimize their operations, plan inventory, and make informed decisions. This case study explores the task of predicting future sales for each store and department based on historical sales data and other relevant factors.
 
